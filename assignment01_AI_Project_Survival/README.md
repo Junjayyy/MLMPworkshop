@@ -2,15 +2,17 @@
 
 Repository: https://github.com/DepthAnything/Depth-Anything-V2.git
 
+Exact commit: a561b849ebae10a6f5ef49e26c83cbbcd36c71bf
+
 Inference task: Monocular Depth Estimation
 
 **Repo map**
 
-Environment: pyproject.toml & requirements.txt
+Environment: requirements.txt
 
 Entry point: run.py
 
-Model: Depth-Anything-V2 (automatically downloads checkpoint weights) 
+Model: Depth-Anything-V2-Small (checkpoint downloaded manually, see Environment setup)
 
 Input: assets/examples/demo01.jpg
 
@@ -19,11 +21,13 @@ Output: vis_depth/demo01.png
 **Environment setup**
 ```text
 git clone https://github.com/DepthAnything/Depth-Anything-V2.git
-cd Depth-Anything-V2_official_fresh
+cd Depth-Anything-V2
 uv python install 3.10
 uv venv --python 3.10
 source .venv/bin/activate
 uv pip install -r requirements.txt
+mkdir -p checkpoints
+curl -L -o checkpoints/depth_anything_v2_vits.pth https://huggingface.co/depth-anything/Depth-Anything-V2-Small/resolve/main/depth_anything_v2_vits.pth
 ```
 
 **Inference** 
