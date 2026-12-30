@@ -1,6 +1,6 @@
-**Reviewer:**
+**Reviewer:** Jialin He
 
-Peer Repo: https://github.com/Junjayyy/MLMPworkshop/blob/main/workshop02_AI_Project_Survival/evidence/README.md
+Repository reviewed: https://github.com/Junjayyy/MLMPworkshop/blob/main/assignment01_AI_Project_Survival/README.md
 
 Reproduction result: PASS
 
@@ -11,3 +11,5 @@ Failed step:
 Missing information:
 
 Suggested fix:
+
+Changes made after peer review: Fixed the cd folder name and added specific commit information and model download steps to the README.
