@@ -45,8 +45,8 @@ Minimal fix: Generated a Personal Access Token (PAT) and performed a force push 
 
 **AI agent check**
 
-Which AI coding agent did you use?: Gemini
+Which AI coding agent did you use?: Gemini, Claude
 
-What did it change?: Guided through resolving git divergent branch merges, updating remote URLs with PAT, and setting up the README structure.
+What did it change?: Guided through resolving git divergent branch merges, updating remote URLs with PAT, and setting up the README structure. Claude pointed out the wrong cd folder name, the missing exact commit and the missing model download step in this README, and suggested the corrections.
 
-How did you verify the change?: Verified that the depth map was successfully generated under vis_depth/demo01.png and successfully pushed to the GitHub repository.
+How did you verify the change?: Verified that the depth map was successfully generated under vis_depth/demo01.png and successfully pushed to the GitHub repository. A classmate then followed the corrected README from a fresh clone and got the same depth map.
